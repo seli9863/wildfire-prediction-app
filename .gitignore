@@ -1,0 +1,31 @@
+#Secrets & Config
+.env
+*.env.*
+api_key.txt
+
+#Python / Backend
+.venv/
+env/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+backend/*.pkl
+backend/enriched_fire_data.json
+
+#Node / Frontend 
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+
+#Data handling
+frontend/src/enriched_fire_data.json
+
+#OS / IDE Junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
